@@ -23,7 +23,7 @@ Tellyhoova automatically detects yt-dlp at the standard Homebrew locations:
 | Apple Silicon | `/opt/homebrew/bin/yt-dlp` |
 | Intel | `/usr/local/bin/yt-dlp` |
 
-If you installed yt-dlp somewhere else, update the path in **Settings → Advanced**.
+If you installed yt-dlp somewhere else, update the path in **Settings → Dependencies**.
 
 ### ffmpeg (recommended)
 
@@ -113,7 +113,7 @@ YouTube sometimes refuses a valid download with a random **HTTP 403**, a rate li
 
 ### Updating yt-dlp
 
-The Downloads bar shows your yt-dlp version. When a newer release is out, it reads "2026.7.4 > 2026.10.26 available" with an **Update** button. One click runs `brew upgrade yt-dlp` for a Homebrew install (or `yt-dlp -U` for a standalone one) and shows the output as it runs. The button is disabled while a download is running. Homebrew builds a fresh Python environment for each yt-dlp version, so Tellyhoova reinstalls Pillow afterwards to keep thumbnail embedding working.
+The Downloads bar shows your yt-dlp version. When a newer release is out, it reads "yt-dlp 2026.7.4 → 2026.10.26 available" with an **Update** button. One click runs `brew upgrade yt-dlp` for a Homebrew install (or `yt-dlp -U` for a standalone one) and shows the output as it runs. The Update button is disabled while a download is running. When yt-dlp is up to date the button reads **Check for update**, which only asks GitHub and installs nothing. When yt-dlp is missing it reads **Install yt-dlp**. Homebrew builds a fresh Python environment for each yt-dlp version, so Tellyhoova reinstalls Pillow afterwards to keep thumbnail embedding working.
 
 If a download still fails with a 403 after its retry, the row says it may need a newer yt-dlp. An out-of-date yt-dlp is a common cause, but some videos are blocked for good.
 
